@@ -16,25 +16,6 @@ Default split
 -------------
 All datasets use a chronological 60/20/20 split by default.
 
-ASSISTments2015 note
---------------------
-In our additional split-sensitivity check, ASSISTments2015 showed materially
-lower AUC with the 60/20/20 allocation. Keeping the same final 20% test period
-but increasing the training portion from 60% to 70% (70/10/20) improved AC-BKT
-AUC from about 0.60 to 0.663931. This is consistent with insufficient fitting
-under the smaller 60% training partition. For ASSISTments2015, we therefore
-recommend running this script with:
-
-    python ac_bkt_main.py --dataset ASSISTments2015 --split 70-10-20
-
-For the other datasets, the default 60/20/20 split is retained unless a
-different split is explicitly requested.
-
-Example
--------
-    python ac_bkt_main.py --dataset ASSISTments2009
-    python ac_bkt_main.py --dataset ASSISTments2015 --split 70-10-20
-
 Dependencies
 ------------
 numpy, pandas, scikit-learn, torch
