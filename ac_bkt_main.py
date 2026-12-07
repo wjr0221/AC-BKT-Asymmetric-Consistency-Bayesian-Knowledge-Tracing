@@ -12,10 +12,6 @@ A compact, publication-oriented implementation containing only:
 The implementation is distilled from the authors' experimental notebook and
 removes ablation, sensitivity, bootstrap, trajectory, and plotting code.
 
-Default split
--------------
-All datasets use a chronological 60/20/20 split by default.
-
 Dependencies
 ------------
 numpy, pandas, scikit-learn, torch
